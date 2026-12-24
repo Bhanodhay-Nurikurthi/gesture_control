@@ -1,0 +1,23 @@
+{
+  "camera_index": 0,
+  "frame_width": 640,
+  "frame_height": 480,
+  "target_fps": 30,
+  "max_hands": 2,
+  "min_detection_confidence": 0.6,
+  "min_presence_confidence": 0.55,
+  "min_tracking_confidence": 0.55,
+  "pose_confirm_frames": 2,
+  "transition_cooldown": 0.8,
+  "require_owner_face": true,
+  "owner_match_threshold": 0.4,
+  "owner_enroll_samples": 12,
+  "owner_verify_interval_frames": 4,
+  "owner_missing_grace_seconds": 1.2,
+  "owner_face_min_score": 0.72,
+  "owner_min_enroll_face_px": 60,
+  "owner_hand_max_dist": 4.2,
+  "preview_window_name": "Slide Control - Open/Fist (Q Quit)",
+  "preview_scale": 1.0,
+  "max_read_failures": 30
+}

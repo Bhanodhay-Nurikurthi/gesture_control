@@ -1,0 +1,26 @@
+# Personal biometric data (never commit!)
+owner_face.json
+
+# Downloaded ML models (auto-downloaded on first run)
+*.task
+*.onnx
+*.part
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# PyInstaller build artifacts
+build/
+dist/
+*.spec
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
